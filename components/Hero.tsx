@@ -33,8 +33,8 @@ export function Hero() {
           {/* Text Content */}
           <div className="max-w-2xl space-y-8">
             <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.1] text-[#3B2A21]">
-              Crafted for <br className="hidden md:block" />
-              <span className="italic font-light text-[#B76E52]">Slow Mornings.</span>
+              Tidak Semua Kopi <br className="hidden md:block" />
+              <span className="italic font-light text-[#B76E52]">harus mengikuti arus.</span>
             </h1>
             
             <p className="text-lg md:text-xl text-[#222222]/70 leading-relaxed max-w-lg">

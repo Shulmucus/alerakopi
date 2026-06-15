@@ -19,7 +19,7 @@ export function ProductCard({ product, onClick }: ProductCardProps) {
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation(); // Prevent opening modal when clicking 'Add to Cart'
-    addToCart(product);
+    addToCart(product, 1, e);
   };
 
   return (

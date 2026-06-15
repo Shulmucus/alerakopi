@@ -34,8 +34,8 @@ export function ProductModal({ productModel, onClose }: ProductModalProps) {
 
   if (!productModel) return null;
 
-  const handleAddToCart = () => {
-    addToCart(productModel.rawProduct);
+  const handleAddToCart = (e: React.MouseEvent) => {
+    addToCart(productModel.rawProduct, 1, e);
     onClose();
   };
 

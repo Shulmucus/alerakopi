@@ -56,6 +56,7 @@ export function Navbar() {
           {/* Actions */}
           <div className="flex items-center space-x-4">
             <button 
+              id="cart-icon"
               onClick={() => setIsCartOpen(true)}
               className="relative p-2 text-[#3B2A21] hover:text-[#B76E52] transition-colors"
               aria-label="Cart"
